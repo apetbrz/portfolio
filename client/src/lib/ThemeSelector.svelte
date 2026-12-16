@@ -13,7 +13,7 @@ if (browser) {
 </script>
 
 <button
-	class="bg-none text-2xl py-2 absolute not-md:right-0 outline-none focus:outline-none focus:text-grv-fg0 text-fg4"
+	class="bg-none text-2xl p-2 outline-none focus:outline-none focus:text-grv-fg0 text-fg4"
 	role="switch"
 	aria-checked={dark_mode}
 	aria-labelledby={`theme-switch`}
