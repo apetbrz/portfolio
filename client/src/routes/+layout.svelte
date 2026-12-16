@@ -33,7 +33,7 @@ let { children } = $props();
 		</div>
 	</aside>
 	<main class="h-min max-h-full max-w-screen not-md:pt-8 md:max-h-full md:w-[60vw] md:overflow-y-scroll overscroll-none">
-		<div class="w-max md:max-w-xl xl:max-w-4xl mx-0 md:px-4 xl:px-8">
+		<div class="w-max md:max-w-xl xl:max-w-4xl not-md:mx-auto md:mx-0 md:px-4 xl:px-8">
 			{@render children()}
 		</div>
 	</main>
