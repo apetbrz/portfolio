@@ -9,6 +9,7 @@ COPY client/package-lock.json client/package-lock.json
 RUN npm run init
 # src files
 COPY client client
+WORKDIR /src/client
 RUN npm run build
 
 # build server rs
