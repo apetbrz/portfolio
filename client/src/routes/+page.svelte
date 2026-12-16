@@ -17,9 +17,9 @@ import Marquee from "$lib/Marquee.svelte";
 
 <div id="maindiv" class="flex flex-col mx-auto w-lg pretty px-2" >
 	<div class="pretty mx-auto w-max text-2xl! font-serif">
-		<p class="m-0! not-md:invisible not-md:h-0">hi, I'm</p>
+		<p class="m-0! not-lg:invisible not-lg:h-0">hi, I'm</p>
 		<h2 class="m-0! p-2">
-			Arthur Taschetto <span class="not-lg:hidden">Petroff</span>
+			Arthur Taschetto <span class="not-sm:hidden">Petroff</span>
 		</h2>
 	</div>
 	<Marquee
@@ -34,7 +34,7 @@ import Marquee from "$lib/Marquee.svelte";
 	<div class="pretty text-center">
 		<h3 class="">Contact Me</h3>
 	</div>
-	<div class="flex flex-row flex-wrap justify-center mx-auto w-sm md:w-2xl pretty sans">
+	<div class="flex flex-row flex-wrap justify-center mx-auto w-sm lg:w-2xl pretty sans">
 		{@render link("Resume", "/assets/resume.pdf")}
 		{@render link("Github", "https://github.com/apetbrz")}
 		{@render link("LinkedIn", "https://www.linkedin.com/in/arthur-t-petroff/")}
